@@ -1,0 +1,71 @@
+.add-student-section {
+  background-color: #ffffff;
+}
+
+.student-form {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+/* Each label + input group */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-field label {
+  margin-bottom: 0.25rem;
+  font-weight: 500;
+}
+
+.form-field input,
+.form-field select {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+}
+
+/* Focus styles when user clicks input */
+.form-field input:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: #1e3a8a;
+  box-shadow: 0 0 0 2px rgba(30, 58, 138, 0.2);
+}
+
+/* Save button */
+.form-button {
+  margin-top: 0.5rem;
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.form-button:hover {
+  background-color: #142052;
+  transform: translateY(-1px);
+}
+
+/* Mobile: make sure form uses full width */
+@media (max-width: 600px) {
+  .student-form {
+    width: 100%;
+  }
+
+  .form-field input,
+  .form-field select {
+    width: 100%;
+  }
+}
